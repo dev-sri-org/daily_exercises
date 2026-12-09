@@ -1,5 +1,5 @@
 {
-  "subtitle": "Build muscle at 55: gym on Monday and Friday, dumbbell and bench workouts at home on Tuesday, Thursday and Saturday, and yoga with 15 minutes of meditation every morning.",
+  "subtitle": "Build muscle at 55: push, pull and legs twice a week, each 72 hours apart (gym on Monday and Friday, dumbbells and bench at home on the other days), core on Monday and Thursday, Sunday off, and yoga with 15 minutes of meditation every morning.",
   "safetyTitle": "Train safely",
   "safety": [
     "Check with the doctor before starting heavy lifting, especially if any medicine dose has changed recently.",
@@ -15,8 +15,8 @@
     {
       "key": "Mon",
       "name": "Mon",
-      "focus": "Gym day",
-      "note": "Morning yoga and meditation at home, then the gym. Works: hips and hamstrings in yoga, plus whatever the instructor's routine covers.",
+      "focus": "Push day + core (gym)",
+      "note": "Morning yoga and meditation at home, then push and core at the gym. Works: chest, shoulders, triceps and core. Pull muscles rest until Tuesday, legs until Wednesday.",
       "tiles": [
         {
           "step": "1. Morning yoga",
@@ -87,35 +87,73 @@
           "tip": "Sit tall on a cushion or chair. Rest attention on the breath at the nostrils; when the mind wanders, come back."
         },
         {
-          "step": "3. Gym with your instructor",
-          "title": "Instructor's routine",
+          "step": "3. Gym: push + core",
+          "title": "Push A + core",
           "mins": 60,
-          "tip": "Your instructor sets the workout. Some reminders:",
+          "tip": "Show your instructor this list; machines or cables are fine swaps. Water, glucose tablets or a small fruit, and a towel. Log weights and reps each set, and walk easily for 10 minutes after.",
           "moves": [
             {
-              "name": "Tell the instructor",
-              "dose": "once",
-              "tip": "Your age, any health conditions, and that you do home workouts on Tuesday, Thursday and Saturday, so the gym days can fill the gaps."
-            },
-            {
-              "name": "Warm up",
+              "name": "Warm-up",
               "dose": "5 to 10 min",
-              "tip": "Treadmill walk or cycle, then light sets."
+              "tip": "Treadmill walk or cycle, arm circles, band pull-aparts, then one light set of the first exercise."
             },
             {
-              "name": "Pack",
-              "dose": "every time",
-              "tip": "Water bottle, glucose tablets or a small fruit, and a towel."
+              "name": "Barbell or machine chest press",
+              "dose": "3 × 8–10",
+              "tip": "Feet flat, shoulder blades pinched. Lower slowly for 2 to 3 seconds.",
+              "q": "machine chest press form"
             },
             {
-              "name": "Log your lifts",
-              "dose": "each set",
-              "tip": "Write down weights and reps so you can add a little each week."
+              "name": "Seated dumbbell shoulder press",
+              "dose": "3 × 8–10",
+              "tip": "Bench upright. Don't arch the lower back.",
+              "q": "seated dumbbell shoulder press form"
             },
             {
-              "name": "Walk after",
+              "name": "Incline dumbbell press",
+              "dose": "3 × 10–12",
+              "tip": "Bench at 30 to 45 degrees.",
+              "q": "incline dumbbell press form"
+            },
+            {
+              "name": "Cable or dumbbell lateral raise",
+              "dose": "3 × 12–15",
+              "tip": "Light weight, lift to shoulder height, no swinging.",
+              "q": "cable lateral raise form"
+            },
+            {
+              "name": "Triceps rope pushdown",
+              "dose": "3 × 12",
+              "tip": "Elbows pinned to the sides; spread the rope at the bottom.",
+              "q": "triceps rope pushdown form"
+            },
+            {
+              "name": "Core",
               "dose": "10 min",
-              "tip": "An easy walk afterwards helps bring the blood sugar down."
+              "tip": "Straight after the lifting."
+            },
+            {
+              "name": "Dead bug",
+              "dose": "3 × 8 each side",
+              "tip": "Lower back stays pressed into the floor.",
+              "q": "dead bug exercise form"
+            },
+            {
+              "name": "Side plank",
+              "dose": "3 × 20–30 sec each side",
+              "tip": "From the knees if needed. Straight line from head to knees or feet.",
+              "q": "side plank beginner form"
+            },
+            {
+              "name": "Bird dog",
+              "dose": "3 × 8 each side",
+              "tip": "Reach the opposite arm and leg long; hips stay level. Pause 2 seconds.",
+              "q": "bird dog exercise form"
+            },
+            {
+              "name": "Cool-down",
+              "dose": "5 min",
+              "tip": "Easy walk around the house, then stretch the muscles you worked."
             }
           ]
         }
@@ -124,8 +162,8 @@
     {
       "key": "Tue",
       "name": "Tue",
-      "focus": "Home: full body A",
-      "note": "Strength at home with dumbbells and the bench. Works: thighs, glutes, hamstrings, chest, back, shoulders, biceps, triceps and core. Yoga stretches the shoulders and chest.",
+      "focus": "Pull day (home)",
+      "note": "Strength at home with dumbbells and the bench. Works: back, rear shoulders, traps and biceps. Yoga stretches the shoulders and chest after Monday's pushing.",
       "tiles": [
         {
           "step": "1. Morning yoga",
@@ -195,28 +233,15 @@
           "tip": "Move attention slowly from the toes to the head, relaxing each part. Good on lifting days."
         },
         {
-          "step": "3. Home workout",
-          "title": "Full body A: dumbbells & bench",
-          "mins": 50,
-          "tip": "Rest 90 sec between sets on big lifts, 60 sec on small ones.",
+          "step": "3. Home: pull",
+          "title": "Pull A: dumbbells & bench",
+          "mins": 45,
+          "tip": "Rest 90 sec between sets on big lifts, 60 sec on small ones. Log weights and reps each set.",
           "moves": [
             {
               "name": "Warm-up",
               "dose": "5 to 8 min",
-              "tip": "Brisk marching, arm circles, 10 bodyweight squats, 10 hip hinges, then one light set of the first exercise.",
-              "q": "full body warm up before weight training"
-            },
-            {
-              "name": "Goblet squat",
-              "dose": "3 × 10–12",
-              "tip": "Hold one dumbbell at the chest. Sit down between the heels, chest up.",
-              "q": "dumbbell goblet squat form"
-            },
-            {
-              "name": "Flat dumbbell bench press",
-              "dose": "3 × 8–12",
-              "tip": "Feet flat, shoulder blades pinched. Lower slowly for 2 to 3 seconds.",
-              "q": "dumbbell bench press form"
+              "tip": "Brisk marching, arm circles, 10 hip hinges, 10 band or towel pull-aparts, then one light set of the first exercise."
             },
             {
               "name": "One-arm dumbbell row",
@@ -225,27 +250,34 @@
               "q": "one arm dumbbell row bench form"
             },
             {
-              "name": "Dumbbell Romanian deadlift",
-              "dose": "3 × 10",
-              "tip": "Push the hips back, dumbbells close to the legs, back flat.",
-              "q": "dumbbell romanian deadlift form"
+              "name": "Chest-supported dumbbell row",
+              "dose": "3 × 10–12",
+              "tip": "Lie face down on the incline bench; easy on the lower back.",
+              "q": "chest supported dumbbell row incline bench"
             },
             {
-              "name": "Seated dumbbell shoulder press",
-              "dose": "3 × 8–10",
-              "tip": "Bench upright. Don't arch the lower back.",
-              "q": "seated dumbbell shoulder press form"
+              "name": "Dumbbell pullover",
+              "dose": "3 × 12",
+              "tip": "Lie along the bench, arms almost straight. Works the lats.",
+              "q": "dumbbell pullover form"
             },
             {
-              "name": "Biceps curl + overhead triceps extension",
-              "dose": "2 × 12 each",
-              "tip": "Do them back to back, then rest."
+              "name": "Rear-delt fly",
+              "dose": "3 × 15",
+              "tip": "Chest on the incline bench, light weights, squeeze the shoulder blades.",
+              "q": "incline bench rear delt fly dumbbell"
             },
             {
-              "name": "Dead bug",
-              "dose": "3 × 8 each side",
-              "tip": "Lower back stays pressed into the floor.",
-              "q": "dead bug exercise form"
+              "name": "Dumbbell shrug",
+              "dose": "2 × 12–15",
+              "tip": "Straight up and down, pause at the top. No rolling.",
+              "q": "dumbbell shrug form"
+            },
+            {
+              "name": "Biceps curl",
+              "dose": "3 × 10–12",
+              "tip": "Elbows still at the sides; lower slowly.",
+              "q": "dumbbell biceps curl form"
             },
             {
               "name": "Cool-down",
@@ -259,8 +291,8 @@
     {
       "key": "Wed",
       "name": "Wed",
-      "focus": "Active recovery",
-      "note": "No weights. Recovery is when the muscles grow. Works: legs, heart and lungs on the walk. Yoga stretches the hamstrings, hips, shoulders and spine.",
+      "focus": "Leg day (home)",
+      "note": "Strength at home with dumbbells and the bench. Works: thighs, glutes, hamstrings and calves. Yoga stretches the hamstrings, hips, shoulders and spine.",
       "tiles": [
         {
           "step": "1. Morning yoga",
@@ -321,20 +353,50 @@
           "tip": "Notice thoughts and sounds without following them, and return to the breath."
         },
         {
-          "step": "3. Move",
-          "title": "Brisk walk & mobility",
-          "mins": 40,
-          "tip": "Best done after a meal; walking helps lower blood sugar.",
+          "step": "3. Home: legs",
+          "title": "Legs A: dumbbells & bench",
+          "mins": 45,
+          "tip": "Rest 90 sec between sets on big lifts, 60 sec on small ones. Log weights and reps each set.",
           "moves": [
             {
-              "name": "Brisk walk",
-              "dose": "30 min",
-              "tip": "Fast enough to breathe harder but still talk."
+              "name": "Warm-up",
+              "dose": "5 to 8 min",
+              "tip": "Brisk marching, 10 bodyweight squats, 10 hip hinges, leg swings, then one light set of the first exercise."
             },
             {
-              "name": "Foam roll or easy stretching",
-              "dose": "10 min",
-              "tip": "Legs, upper back and chest."
+              "name": "Goblet squat",
+              "dose": "3 × 10–12",
+              "tip": "Hold one dumbbell at the chest. Sit down between the heels, chest up.",
+              "q": "dumbbell goblet squat form"
+            },
+            {
+              "name": "Dumbbell Romanian deadlift",
+              "dose": "3 × 10",
+              "tip": "Push the hips back, dumbbells close to the legs, back flat.",
+              "q": "dumbbell romanian deadlift form"
+            },
+            {
+              "name": "Reverse lunge",
+              "dose": "3 × 8 each side",
+              "tip": "Step back, both knees bend to 90 degrees. Hold the bench for balance at first.",
+              "q": "dumbbell reverse lunge form"
+            },
+            {
+              "name": "Dumbbell hip thrust",
+              "dose": "3 × 12",
+              "tip": "Upper back on the bench, dumbbell on the hips. Squeeze the glutes at the top.",
+              "q": "dumbbell hip thrust bench form"
+            },
+            {
+              "name": "Standing calf raise",
+              "dose": "3 × 15",
+              "tip": "Hold dumbbells, pause at the top.",
+              "q": "dumbbell calf raise form"
+            },
+            {
+              "name": "Cool-down",
+              "dose": "5 min",
+              "tip": "Easy walk around the house, then stretch the muscles you worked."
             }
           ]
         }
@@ -343,8 +405,8 @@
     {
       "key": "Thu",
       "name": "Thu",
-      "focus": "Home: full body B",
-      "note": "Strength at home with dumbbells and the bench. Works: thighs, glutes, upper chest, back, shoulders, biceps, triceps, side of the core and calves. Yoga stretches the spine and back.",
+      "focus": "Push day + core (home)",
+      "note": "Push and core again, 72 hours after Monday. Works: chest, shoulders, triceps and core. Yoga stretches the spine and back.",
       "tiles": [
         {
           "step": "1. Morning yoga",
@@ -416,40 +478,33 @@
           "tip": "Move attention slowly from the toes to the head, relaxing each part. Good on lifting days."
         },
         {
-          "step": "3. Home workout",
-          "title": "Full body B: dumbbells & bench",
-          "mins": 50,
-          "tip": "Rest 90 sec between sets on big lifts, 60 sec on small ones.",
+          "step": "3. Home: push + core",
+          "title": "Push B + core: dumbbells & bench",
+          "mins": 55,
+          "tip": "Rest 90 sec between sets on big lifts, 60 sec on small ones. Log weights and reps each set.",
           "moves": [
             {
               "name": "Warm-up",
               "dose": "5 to 8 min",
-              "tip": "Brisk marching, arm circles, 10 bodyweight squats, 10 hip hinges, then one light set of the first exercise.",
-              "q": "full body warm up before weight training"
+              "tip": "Brisk marching, arm circles, 10 wall push-ups, then one light set of the first exercise."
             },
             {
-              "name": "Bulgarian split squat",
-              "dose": "3 × 8 each side",
-              "tip": "Rear foot on the bench. Start with bodyweight; hold dumbbells once balance is good. Reverse lunges are a fine swap.",
-              "q": "bulgarian split squat dumbbell form"
-            },
-            {
-              "name": "Incline dumbbell press",
+              "name": "Flat dumbbell bench press",
               "dose": "3 × 8–12",
-              "tip": "Bench at 30 to 45 degrees.",
-              "q": "incline dumbbell press form"
+              "tip": "Feet flat, shoulder blades pinched. Lower slowly for 2 to 3 seconds.",
+              "q": "dumbbell bench press form"
             },
             {
-              "name": "Chest-supported dumbbell row",
-              "dose": "3 × 10–12",
-              "tip": "Lie face down on the incline bench; easy on the lower back.",
-              "q": "chest supported dumbbell row incline bench"
+              "name": "Standing dumbbell overhead press",
+              "dose": "3 × 8–10",
+              "tip": "Squeeze the glutes and brace; don't lean back.",
+              "q": "standing dumbbell overhead press form"
             },
             {
-              "name": "Dumbbell hip thrust",
+              "name": "Dumbbell fly on the bench",
               "dose": "3 × 12",
-              "tip": "Upper back on the bench, dumbbell on the hips. Squeeze the glutes at the top.",
-              "q": "dumbbell hip thrust bench form"
+              "tip": "Light weight, slight bend in the elbows, slow stretch.",
+              "q": "dumbbell fly bench form"
             },
             {
               "name": "Lateral raise",
@@ -458,20 +513,33 @@
               "q": "dumbbell lateral raise form"
             },
             {
-              "name": "Hammer curl + lying triceps extension",
-              "dose": "2 × 12 each",
-              "tip": "Lying extension on the bench, lower the dumbbells beside the head."
+              "name": "Lying triceps extension",
+              "dose": "3 × 10–12",
+              "tip": "On the bench, lower the dumbbells beside the head.",
+              "q": "dumbbell lying triceps extension form"
             },
             {
-              "name": "Side plank",
-              "dose": "3 × 20–30 sec each side",
-              "tip": "From the knees if needed."
+              "name": "Core",
+              "dose": "10 min",
+              "tip": "Straight after the lifting."
             },
             {
-              "name": "Standing calf raise",
-              "dose": "2 × 15",
-              "tip": "Hold dumbbells, pause at the top.",
-              "q": "dumbbell calf raise form"
+              "name": "Plank",
+              "dose": "3 × 30–40 sec",
+              "tip": "Straight line from head to heels, breathe normally. From the knees if needed.",
+              "q": "plank proper form"
+            },
+            {
+              "name": "Reverse crunch",
+              "dose": "3 × 10–12",
+              "tip": "Lying on the bench or floor, curl the hips up slowly. No swinging.",
+              "q": "reverse crunch form"
+            },
+            {
+              "name": "Suitcase carry",
+              "dose": "3 × 30 steps each side",
+              "tip": "One heavy dumbbell in one hand; stand tall, don't lean.",
+              "q": "suitcase carry form"
             },
             {
               "name": "Cool-down",
@@ -485,8 +553,8 @@
     {
       "key": "Fri",
       "name": "Fri",
-      "focus": "Gym day",
-      "note": "Morning yoga and meditation at home, then the gym. Works: hips, thighs and hamstrings in yoga, plus whatever the instructor's routine covers.",
+      "focus": "Pull day (gym)",
+      "note": "Morning yoga and meditation at home, then pull at the gym, 72 hours after Tuesday. Works: back, lats, rear shoulders and biceps. Yoga stretches the hips and legs ahead of Saturday.",
       "tiles": [
         {
           "step": "1. Morning yoga",
@@ -551,35 +619,56 @@
           "tip": "Sit tall on a cushion or chair. Rest attention on the breath at the nostrils; when the mind wanders, come back."
         },
         {
-          "step": "3. Gym with your instructor",
-          "title": "Instructor's routine",
-          "mins": 60,
-          "tip": "Your instructor sets the workout. Some reminders:",
+          "step": "3. Gym: pull",
+          "title": "Pull B",
+          "mins": 55,
+          "tip": "Show your instructor this list; machines or cables are fine swaps. Water, glucose tablets or a small fruit, and a towel. Log weights and reps each set, and walk easily for 10 minutes after.",
           "moves": [
             {
-              "name": "Tell the instructor",
-              "dose": "once",
-              "tip": "Your age, any health conditions, and that you do home workouts on Tuesday, Thursday and Saturday, so the gym days can fill the gaps."
-            },
-            {
-              "name": "Warm up",
+              "name": "Warm-up",
               "dose": "5 to 10 min",
-              "tip": "Treadmill walk or cycle, then light sets."
+              "tip": "Rowing machine or cycle, arm circles, then one light set of the first exercise."
             },
             {
-              "name": "Pack",
-              "dose": "every time",
-              "tip": "Water bottle, glucose tablets or a small fruit, and a towel."
+              "name": "Lat pulldown",
+              "dose": "3 × 8–12",
+              "tip": "Pull the bar to the upper chest, elbows down and back. No leaning far back.",
+              "q": "lat pulldown form"
             },
             {
-              "name": "Log your lifts",
-              "dose": "each set",
-              "tip": "Write down weights and reps so you can add a little each week."
+              "name": "Seated cable row",
+              "dose": "3 × 10–12",
+              "tip": "Chest tall, pull to the belly, squeeze the shoulder blades.",
+              "q": "seated cable row form"
             },
             {
-              "name": "Walk after",
-              "dose": "10 min",
-              "tip": "An easy walk afterwards helps bring the blood sugar down."
+              "name": "Face pull",
+              "dose": "3 × 15",
+              "tip": "Rope at face height; pull towards the eyes, elbows high. Good for shoulder health.",
+              "q": "face pull form"
+            },
+            {
+              "name": "Back extension (45 degree)",
+              "dose": "2 × 12",
+              "tip": "Bodyweight only; hinge at the hips, stop when the body is straight.",
+              "q": "45 degree back extension form"
+            },
+            {
+              "name": "Hammer curl",
+              "dose": "3 × 10–12",
+              "tip": "Palms facing each other, elbows still.",
+              "q": "dumbbell hammer curl form"
+            },
+            {
+              "name": "Assisted pull-up (optional)",
+              "dose": "2 × 6–8",
+              "tip": "Use the assisted machine or a band if the gym has one.",
+              "q": "assisted pull up machine form"
+            },
+            {
+              "name": "Cool-down",
+              "dose": "5 min",
+              "tip": "Easy walk around the house, then stretch the muscles you worked."
             }
           ]
         }
@@ -588,8 +677,8 @@
     {
       "key": "Sat",
       "name": "Sat",
-      "focus": "Home: full body C",
-      "note": "A lighter full-body session the day after the gym. Works: thighs, inner thighs, glutes, chest, back, rear shoulders, grip and core. Yoga stretches the waist and side body.",
+      "focus": "Leg day (home)",
+      "note": "Legs again, 72 hours after Wednesday. Works: thighs, inner thighs, glutes, hamstrings, calves and grip. Yoga stretches the waist and side body.",
       "tiles": [
         {
           "step": "1. Morning yoga",
@@ -654,16 +743,21 @@
           "tip": "Move attention slowly from the toes to the head, relaxing each part. Good on lifting days."
         },
         {
-          "step": "3. Home workout",
-          "title": "Full body C: lighter, more reps",
+          "step": "3. Home: legs",
+          "title": "Legs B: dumbbells & bench",
           "mins": 45,
-          "tip": "Shorter rests (45 to 60 sec). Keep it a little easier the day after the gym.",
+          "tip": "Rest 90 sec between sets on big lifts, 60 sec on small ones. Log weights and reps each set.",
           "moves": [
             {
               "name": "Warm-up",
               "dose": "5 to 8 min",
-              "tip": "Brisk marching, arm circles, 10 bodyweight squats, 10 hip hinges, then one light set of the first exercise.",
-              "q": "full body warm up before weight training"
+              "tip": "Brisk marching, 10 bodyweight squats, 10 hip hinges, leg swings, then one light set of the first exercise."
+            },
+            {
+              "name": "Bulgarian split squat",
+              "dose": "3 × 8 each side",
+              "tip": "Rear foot on the bench. Start with bodyweight; hold dumbbells once balance is good. Reverse lunges are a fine swap.",
+              "q": "bulgarian split squat dumbbell form"
             },
             {
               "name": "Dumbbell sumo squat",
@@ -672,16 +766,10 @@
               "q": "dumbbell sumo squat form"
             },
             {
-              "name": "Dumbbell fly on the bench",
-              "dose": "3 × 12",
-              "tip": "Light weight, slight bend in the elbows, slow stretch.",
-              "q": "dumbbell fly bench form"
-            },
-            {
-              "name": "Dumbbell pullover",
-              "dose": "3 × 12",
-              "tip": "Lie across or along the bench, arms almost straight.",
-              "q": "dumbbell pullover form"
+              "name": "Dumbbell step-up",
+              "dose": "3 × 8 each side",
+              "tip": "Use a low, sturdy step or the bench if steady. Push through the front heel.",
+              "q": "dumbbell step up form"
             },
             {
               "name": "Single-leg glute bridge",
@@ -689,21 +777,16 @@
               "tip": "Good for balance and the lower back."
             },
             {
-              "name": "Rear-delt fly",
+              "name": "Seated calf raise",
               "dose": "3 × 15",
-              "tip": "Chest on the incline bench, light weights, squeeze the shoulder blades.",
-              "q": "incline bench rear delt fly dumbbell"
+              "tip": "Sit on the bench, dumbbells on the knees, raise the heels.",
+              "q": "seated dumbbell calf raise"
             },
             {
               "name": "Farmer's carry",
               "dose": "3 × 40 steps",
               "tip": "Heavy dumbbells, stand tall, walk slowly. Builds grip and posture.",
               "q": "farmers carry dumbbell form"
-            },
-            {
-              "name": "Plank",
-              "dose": "3 × 30 sec",
-              "tip": "Straight line from head to heels, breathe normally."
             },
             {
               "name": "Cool-down",

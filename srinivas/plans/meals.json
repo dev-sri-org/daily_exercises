@@ -20,7 +20,7 @@
     {
       "key": "Mon",
       "name": "Mon",
-      "focus": "Gym day",
+      "focus": "Gym: push day",
       "meals": [
         {
           "slot": "Meal 1",
@@ -72,7 +72,7 @@
     {
       "key": "Tue",
       "name": "Tue",
-      "focus": "Strength day",
+      "focus": "Pull day",
       "meals": [
         {
           "slot": "Meal 1",
@@ -124,7 +124,7 @@
     {
       "key": "Wed",
       "name": "Wed",
-      "focus": "Recovery day",
+      "focus": "Leg day",
       "meals": [
         {
           "slot": "Meal 1",
@@ -176,7 +176,7 @@
     {
       "key": "Thu",
       "name": "Thu",
-      "focus": "Home workout",
+      "focus": "Push day",
       "meals": [
         {
           "slot": "Meal 1",
@@ -228,7 +228,7 @@
     {
       "key": "Fri",
       "name": "Fri",
-      "focus": "Gym day",
+      "focus": "Gym: pull day",
       "meals": [
         {
           "slot": "Meal 1",
@@ -280,7 +280,7 @@
     {
       "key": "Sat",
       "name": "Sat",
-      "focus": "Active day",
+      "focus": "Leg day",
       "meals": [
         {
           "slot": "Meal 1",

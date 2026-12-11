@@ -22,6 +22,7 @@ body[data-section="shopping"]{--accent:#2f6f3e}
 /* Exercises / Meals tabs at the top of a member's app */
 .sections{display:grid;grid-template-columns:repeat(var(--n,2),1fr);gap:10px;margin:14px 0 14px}
 .section{font:inherit;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center;gap:10px;min-height:64px;padding:10px;border-radius:16px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.sections[hidden]{display:none}
 .section img{width:36px;height:36px;border-radius:9px;flex:none}
 .section[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 @media(max-width:560px){.sections.many{gap:6px}.sections.many .section{flex-direction:column;gap:4px;font-size:16px;padding:8px 4px;border-radius:14px}.sections.many .section img{width:30px;height:30px}}

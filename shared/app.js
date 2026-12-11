@@ -123,6 +123,7 @@ function renderAll(){
   document.title = $("title").textContent = name ? ui("plan")(name) : ui("noName");
   $("date").textContent = now.toLocaleDateString(lang==="te" ? "te-IN" : "en-US", { weekday:"long", year:"numeric", month:"long", day:"numeric" });
 
+  $("sections").hidden = sections.length < 2;  // a member with only exercises needs no tab buttons
   $("sections").style.setProperty("--n", sections.length);
   $("sections").classList.toggle("many", sections.length > 2);
   $("sections").innerHTML = sections.map(s =>

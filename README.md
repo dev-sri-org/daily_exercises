@@ -1,6 +1,6 @@
 # Family Health
 
-Each family member has their own installable web app with two tabs: Exercises and Meals.
+Each family member has their own installable web app with two tabs: Exercises and Meals. Srinivas's app has only Exercises.
 Link straight to a tab with `#exercises` or `#meals`, e.g. `.../nanna/#meals`.
 
 The **తెలుగు / English** button switches the language, and the phone remembers the choice.
@@ -32,7 +32,8 @@ nanna/                    Nanna's app
   plans/exercises.json    Nanna's exercise plan
   plans/meals.json        Nanna's meal plan
 amma/                     Amma's app (same files, her own plans)
-srinivas/, saumya/        Srinivas's and Saumya's apps (English only)
+srinivas/                 Srinivas's app: exercises only (gym or home), English only
+saumya/                   Saumya's app (English only)
 tools/saumya_meals.py     Builds Saumya's meal plan (see below)
 exercises/, meal_plan/    Old addresses; they redirect to the member's app
 ```
@@ -48,7 +49,7 @@ exercises/, meal_plan/    Old addresses; they redirect to the member's app
 
 ## Updating shared code
 
-Each `index.html` loads the shared files with `?v=3`. When you change `shared/*.js` or `app.css`, bump that number
+Each `index.html` loads the shared files with `?v=4`. When you change `shared/*.js` or `app.css`, bump that number
 in all four `index.html` files so phones fetch the new copies together instead of mixing old and new files.
 
 ## Plan format
@@ -74,12 +75,12 @@ Each meal plan day has `meals`: `{ slot, dish, items: [...], why, nutrition }`. 
 
 ## Shopping list
 
-Srinivas's app has a third tab, Shopping, built from `srinivas/plans/shopping.json`: a week of ingredients, one card per meal.
+`shared/shopping.js` adds a Shopping tab, a week of ingredients with one card per meal, built from the member's `plans/shopping.json`.
 Each card is `{ title, for, groups: [{ name, items: [{ name, qty, note }] }] }`. Ticks are saved on the phone until "Clear ticks".
-Update the amounts there when the meal plan changes. To give another member the tab, add
-`<script src="../shared/shopping.js"></script>` after `meals.js` in their `index.html` and add their own `plans/shopping.json`.
+No app uses it now (Srinivas's app dropped its meals); to add it, put `<script src="../shared/shopping.js"></script>` after `meals.js`
+in that member's `index.html` and add their `plans/shopping.json`.
 
 ## Shared meals
 
-Saumya's Meal 1 and Meal 2 come from `tools/saumya_shared_meals.json` (Srinivas's earlier plan), plus her own breakfast.
+Saumya's Meal 1 and Meal 2 come from `tools/saumya_shared_meals.json` (a copy of Srinivas's old meal plan), plus her own breakfast.
 After changing that file (or her breakfasts in `tools/saumya_meals.py`), run `python tools/saumya_meals.py` to rebuild `saumya/plans/meals.json`.

@@ -2,14 +2,15 @@
 // Pages and plans are fetched fresh when online (so updates show up right away)
 // and fall back to the cached copy when offline.
 const APP = location.pathname.split("/").slice(-2, -1)[0];  // member folder, e.g. "nanna"
-const CACHE = APP + "-v7";
+const CACHE = APP + "-v8";
 const PRECACHE = ["./", "./manifest.webmanifest",
   "./plans/exercises.json", "./plans/meals.json",
   "../shared/app.css", "../shared/app.js", "../shared/exercises.js", "../shared/meals.js", "../shared/shopping.js",
   "../shared/icons/heart-192.png", "../shared/icons/bowl-192.png", "../shared/icons/cart-192.png"];
 
 self.addEventListener("install", e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
+  // Each file on its own: Srinivas has no meals.json, and one missing file would stop the install
+  e.waitUntil(caches.open(CACHE).then(c => Promise.all(PRECACHE.map(u => c.add(u).catch(() => {})))).then(() => self.skipWaiting()));
 });
 
 // All apps on this site share one cache storage, so only clear this app's older caches

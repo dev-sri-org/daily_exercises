@@ -1,5 +1,5 @@
 {
-  "subtitle": "Build muscle at 55: push, pull and legs twice a week, each 72 hours apart, with core on Monday and Thursday and Sunday off. Each workout has a gym and a home version; tap Gym or Home. Yoga with 15 minutes of meditation every morning.",
+  "subtitle": "Build muscle at 55: push, pull and legs twice a week, each 72 hours apart, with core on Monday and Thursday and Sunday off. Each workout has a gym and a home version; tap Gym or Home.",
   "safetyTitle": "Train safely",
   "safety": [
     "Check with the doctor before starting heavy lifting, especially if any medicine dose has changed recently.",
@@ -7,7 +7,6 @@
     "<strong>Form before weight.</strong> Stop each set with 1 or 2 good reps left. Breathe out as you lift; never hold your breath.",
     "<strong>Add weight slowly:</strong> when you can do the top of the rep range for every set with good form, go up 1 to 2 kg next time.",
     "On the bench, use a weight you can control over the face and chest. Don't train to failure alone.",
-    "Yoga: move only to a comfortable stretch, never into pain. Full shoulder stand and headstand are left out on purpose.",
     "<strong>Stop</strong> for sharp joint pain, dizziness or unusual breathlessness. <strong>Call for an ambulance</strong> for chest pain or pressure, fainting, sudden weakness or trouble speaking.",
     "Sleep 7 to 8 hours. Muscles are built during rest."
   ],
@@ -19,75 +18,7 @@
       "note": "Works: chest, shoulders, triceps and core. Pull muscles rest until Tuesday, legs until Wednesday.",
       "tiles": [
         {
-          "step": "1. Morning yoga",
-          "title": "Hips & hamstrings",
-          "mins": 28,
-          "tip": "First thing in the morning, on an empty stomach (the morning tablet with water is fine). Breathe through the nose and never push into pain.",
-          "moves": [
-            {
-              "name": "Easy seated breathing",
-              "dose": "1 min",
-              "tip": "Sit tall, slow breaths through the nose. Notice how the body feels today."
-            },
-            {
-              "name": "Cat-cow (Marjaryasana-Bitilasana)",
-              "dose": "1 min",
-              "tip": "Move with the breath to warm up the spine."
-            },
-            {
-              "name": "Surya Namaskar, slow",
-              "dose": "4 rounds",
-              "tip": "Bend the knees in the forward folds. Step back, don't jump.",
-              "q": "surya namaskar slow for beginners"
-            },
-            {
-              "name": "Low lunge (Anjaneyasana)",
-              "dose": "45 sec each side",
-              "tip": "Pad the back knee. Sink the hips forward gently."
-            },
-            {
-              "name": "Half split (Ardha Hanumanasana)",
-              "dose": "45 sec each side",
-              "tip": "Hands on blocks or books. Back flat, front leg long."
-            },
-            {
-              "name": "Bound angle (Baddha Konasana)",
-              "dose": "1 min",
-              "tip": "Sit on a folded blanket so the back stays tall."
-            },
-            {
-              "name": "Head-to-knee pose (Janu Sirsasana)",
-              "dose": "45 sec each side",
-              "tip": "Fold from the hips, not the upper back."
-            },
-            {
-              "name": "Reclined hand-to-big-toe (Supta Padangusthasana)",
-              "dose": "1 min each side",
-              "tip": "Use a strap or towel around the foot.",
-              "q": "supta padangusthasana with strap"
-            },
-            {
-              "name": "Bridge (Setu Bandhasana)",
-              "dose": "3 × 30 sec",
-              "tip": "Opens the front of the hips and the chest."
-            },
-            {
-              "name": "Shavasana (corpse pose)",
-              "dose": "3 min",
-              "tip": "Lie still and let the whole body go heavy before the meditation.",
-              "q": "shavasana how to relax"
-            }
-          ]
-        },
-        {
-          "step": "2. Meditation",
-          "title": "Breath meditation (Anapana), 15 minutes",
-          "mins": 15,
-          "id": "CuHAfop5urA",
-          "tip": "Sit tall on a cushion or chair. Rest attention on the breath at the nostrils; when the mind wanders, come back."
-        },
-        {
-          "step": "3. Workout",
+          "step": "Workout",
           "options": [
             {
               "label": "Gym",
@@ -239,77 +170,10 @@
       "key": "Tue",
       "name": "Tue",
       "focus": "Pull day",
-      "note": "Works: back, rear shoulders, traps and biceps. Yoga stretches the shoulders and chest after Monday's pushing.",
+      "note": "Works: back, rear shoulders, traps and biceps.",
       "tiles": [
         {
-          "step": "1. Morning yoga",
-          "title": "Shoulders & chest",
-          "mins": 27,
-          "tip": "First thing in the morning, on an empty stomach (the morning tablet with water is fine). Breathe through the nose and never push into pain.",
-          "moves": [
-            {
-              "name": "Easy seated breathing",
-              "dose": "1 min",
-              "tip": "Sit tall, slow breaths through the nose. Notice how the body feels today."
-            },
-            {
-              "name": "Neck and shoulder rolls",
-              "dose": "1 min"
-            },
-            {
-              "name": "Cat-cow (Marjaryasana-Bitilasana)",
-              "dose": "1 min"
-            },
-            {
-              "name": "Thread the needle",
-              "dose": "45 sec each side",
-              "tip": "Opens the upper back after pressing days."
-            },
-            {
-              "name": "Puppy pose (Uttana Shishosana)",
-              "dose": "1 min",
-              "tip": "Hips over the knees, chest melts down."
-            },
-            {
-              "name": "Cow-face arms (Gomukhasana arms)",
-              "dose": "30 sec each side",
-              "tip": "Hold a strap or towel if the hands don't meet."
-            },
-            {
-              "name": "Eagle arms (Garudasana arms)",
-              "dose": "30 sec each side"
-            },
-            {
-              "name": "Camel, supported (Ustrasana)",
-              "dose": "3 × 20 sec",
-              "tip": "Hands on the lower back, hips forward. Skip if the neck or back complains."
-            },
-            {
-              "name": "Fish pose, supported (Matsyasana)",
-              "dose": "1 min",
-              "tip": "Lie back over a rolled blanket or block under the upper back."
-            },
-            {
-              "name": "Child's pose (Balasana)",
-              "dose": "1 min"
-            },
-            {
-              "name": "Shavasana (corpse pose)",
-              "dose": "3 min",
-              "tip": "Lie still and let the whole body go heavy before the meditation.",
-              "q": "shavasana how to relax"
-            }
-          ]
-        },
-        {
-          "step": "2. Meditation",
-          "title": "Body scan meditation, 15 minutes",
-          "mins": 15,
-          "id": "xu7-MvMRf0Q",
-          "tip": "Move attention slowly from the toes to the head, relaxing each part. Good on lifting days."
-        },
-        {
-          "step": "3. Workout",
+          "step": "Workout",
           "options": [
             {
               "label": "Gym",
@@ -427,68 +291,10 @@
       "key": "Wed",
       "name": "Wed",
       "focus": "Leg day",
-      "note": "Works: thighs, glutes, hamstrings and calves. Yoga stretches the hamstrings, hips, shoulders and spine.",
+      "note": "Works: thighs, glutes, hamstrings and calves.",
       "tiles": [
         {
-          "step": "1. Morning yoga",
-          "title": "Sun salutation flow",
-          "mins": 28,
-          "tip": "First thing in the morning, on an empty stomach (the morning tablet with water is fine). Breathe through the nose and never push into pain.",
-          "moves": [
-            {
-              "name": "Easy seated breathing",
-              "dose": "1 min",
-              "tip": "Sit tall, slow breaths through the nose. Notice how the body feels today."
-            },
-            {
-              "name": "Surya Namaskar",
-              "dose": "6 to 8 rounds",
-              "tip": "Slow and steady, one breath per movement.",
-              "q": "surya namaskar step by step"
-            },
-            {
-              "name": "Triangle (Trikonasana)",
-              "dose": "45 sec each side",
-              "tip": "Hand on the shin or a block, not the floor."
-            },
-            {
-              "name": "Warrior II (Virabhadrasana II)",
-              "dose": "45 sec each side",
-              "tip": "Front knee over the ankle."
-            },
-            {
-              "name": "Pyramid pose (Parsvottanasana)",
-              "dose": "45 sec each side",
-              "tip": "Hands on blocks; stretches the hamstrings."
-            },
-            {
-              "name": "Seated forward bend (Paschimottanasana)",
-              "dose": "1 min",
-              "tip": "Strap around the feet; keep the back long rather than reaching far."
-            },
-            {
-              "name": "Legs up the wall (Viparita Karani)",
-              "dose": "3 min",
-              "tip": "A safe swap for shoulder stand. Calms the body before meditation.",
-              "q": "viparita karani legs up the wall"
-            },
-            {
-              "name": "Shavasana (corpse pose)",
-              "dose": "3 min",
-              "tip": "Lie still and let the whole body go heavy before the meditation.",
-              "q": "shavasana how to relax"
-            }
-          ]
-        },
-        {
-          "step": "2. Meditation",
-          "title": "Mindfulness meditation, 15 minutes",
-          "mins": 15,
-          "id": "JQE-XQkisp8",
-          "tip": "Notice thoughts and sounds without following them, and return to the breath."
-        },
-        {
-          "step": "3. Workout",
+          "step": "Workout",
           "options": [
             {
               "label": "Gym",
@@ -594,79 +400,10 @@
       "key": "Thu",
       "name": "Thu",
       "focus": "Push day + core",
-      "note": "Push and core again, 72 hours after Monday. Works: chest, shoulders, triceps and core. Yoga stretches the spine and back.",
+      "note": "Push and core again, 72 hours after Monday. Works: chest, shoulders, triceps and core.",
       "tiles": [
         {
-          "step": "1. Morning yoga",
-          "title": "Spine & back",
-          "mins": 27,
-          "tip": "First thing in the morning, on an empty stomach (the morning tablet with water is fine). Breathe through the nose and never push into pain.",
-          "moves": [
-            {
-              "name": "Easy seated breathing",
-              "dose": "1 min",
-              "tip": "Sit tall, slow breaths through the nose. Notice how the body feels today."
-            },
-            {
-              "name": "Cat-cow (Marjaryasana-Bitilasana)",
-              "dose": "1 min"
-            },
-            {
-              "name": "Child's pose (Balasana)",
-              "dose": "1 min",
-              "tip": "Knees wide, arms forward, forehead down."
-            },
-            {
-              "name": "Downward dog (Adho Mukha Svanasana)",
-              "dose": "3 × 30 sec",
-              "tip": "Bend the knees as much as needed to keep the back long."
-            },
-            {
-              "name": "Cobra (Bhujangasana)",
-              "dose": "3 × 20 sec",
-              "tip": "Lift with the back muscles, elbows soft, shoulders down."
-            },
-            {
-              "name": "Locust (Shalabhasana)",
-              "dose": "3 × 15 sec",
-              "tip": "Strengthens the back that the deadlifts and rows depend on."
-            },
-            {
-              "name": "Sphinx pose",
-              "dose": "1 min",
-              "tip": "A gentle backbend on the forearms."
-            },
-            {
-              "name": "Seated twist (Ardha Matsyendrasana)",
-              "dose": "45 sec each side",
-              "tip": "Grow tall on the inhale, twist a little more on the exhale."
-            },
-            {
-              "name": "Knees-to-chest (Pavanamuktasana)",
-              "dose": "1 min",
-              "tip": "Rock gently side to side to massage the lower back."
-            },
-            {
-              "name": "Reclined twist (Supta Matsyendrasana)",
-              "dose": "1 min each side"
-            },
-            {
-              "name": "Shavasana (corpse pose)",
-              "dose": "3 min",
-              "tip": "Lie still and let the whole body go heavy before the meditation.",
-              "q": "shavasana how to relax"
-            }
-          ]
-        },
-        {
-          "step": "2. Meditation",
-          "title": "Body scan meditation, 15 minutes",
-          "mins": 15,
-          "id": "xu7-MvMRf0Q",
-          "tip": "Move attention slowly from the toes to the head, relaxing each part. Good on lifting days."
-        },
-        {
-          "step": "3. Workout",
+          "step": "Workout",
           "options": [
             {
               "label": "Gym",
@@ -818,72 +555,10 @@
       "key": "Fri",
       "name": "Fri",
       "focus": "Pull day",
-      "note": "Pull again, 72 hours after Tuesday. Works: back, lats, rear shoulders and biceps. Yoga stretches the hips and legs ahead of Saturday.",
+      "note": "Pull again, 72 hours after Tuesday. Works: back, lats, rear shoulders and biceps.",
       "tiles": [
         {
-          "step": "1. Morning yoga",
-          "title": "Hips & legs",
-          "mins": 28,
-          "tip": "First thing in the morning, on an empty stomach (the morning tablet with water is fine). Breathe through the nose and never push into pain.",
-          "moves": [
-            {
-              "name": "Easy seated breathing",
-              "dose": "1 min",
-              "tip": "Sit tall, slow breaths through the nose. Notice how the body feels today."
-            },
-            {
-              "name": "Surya Namaskar, slow",
-              "dose": "3 rounds"
-            },
-            {
-              "name": "Garland squat (Malasana)",
-              "dose": "1 min",
-              "tip": "Heels on a folded mat if they lift. Hold the bench for support."
-            },
-            {
-              "name": "Low lunge with quad stretch",
-              "dose": "45 sec each side",
-              "tip": "Hold the back foot with a strap if needed."
-            },
-            {
-              "name": "Pigeon pose (Eka Pada Rajakapotasana prep)",
-              "dose": "1 min each side",
-              "tip": "Or reclined figure-4 if the knee complains.",
-              "q": "pigeon pose beginners modification"
-            },
-            {
-              "name": "Wide-legged seated forward bend (Upavistha Konasana)",
-              "dose": "1 min"
-            },
-            {
-              "name": "Cow-face legs (Gomukhasana legs)",
-              "dose": "45 sec each side"
-            },
-            {
-              "name": "Happy baby (Ananda Balasana)",
-              "dose": "1 min"
-            },
-            {
-              "name": "Legs up the wall (Viparita Karani)",
-              "dose": "3 min"
-            },
-            {
-              "name": "Shavasana (corpse pose)",
-              "dose": "3 min",
-              "tip": "Lie still and let the whole body go heavy before the meditation.",
-              "q": "shavasana how to relax"
-            }
-          ]
-        },
-        {
-          "step": "2. Meditation",
-          "title": "Breath meditation (Anapana), 15 minutes",
-          "mins": 15,
-          "id": "CuHAfop5urA",
-          "tip": "Sit tall on a cushion or chair. Rest attention on the breath at the nostrils; when the mind wanders, come back."
-        },
-        {
-          "step": "3. Workout",
+          "step": "Workout",
           "options": [
             {
               "label": "Gym",
@@ -1001,72 +676,10 @@
       "key": "Sat",
       "name": "Sat",
       "focus": "Leg day",
-      "note": "Legs again, 72 hours after Wednesday. Works: thighs, inner thighs, glutes, hamstrings, calves and grip. Yoga stretches the waist and side body.",
+      "note": "Legs again, 72 hours after Wednesday. Works: thighs, inner thighs, glutes, hamstrings, calves and grip.",
       "tiles": [
         {
-          "step": "1. Morning yoga",
-          "title": "Twists & side body",
-          "mins": 27,
-          "tip": "First thing in the morning, on an empty stomach (the morning tablet with water is fine). Breathe through the nose and never push into pain.",
-          "moves": [
-            {
-              "name": "Easy seated breathing",
-              "dose": "1 min",
-              "tip": "Sit tall, slow breaths through the nose. Notice how the body feels today."
-            },
-            {
-              "name": "Cat-cow (Marjaryasana-Bitilasana)",
-              "dose": "1 min"
-            },
-            {
-              "name": "Gate pose (Parighasana)",
-              "dose": "45 sec each side",
-              "tip": "Long stretch along the side of the body."
-            },
-            {
-              "name": "Extended side angle (Utthita Parsvakonasana)",
-              "dose": "45 sec each side",
-              "tip": "Forearm on the thigh is fine."
-            },
-            {
-              "name": "Revolved chair (Parivrtta Utkatasana)",
-              "dose": "30 sec each side",
-              "tip": "Palms together, twist from the upper back."
-            },
-            {
-              "name": "Revolved triangle (Parivrtta Trikonasana)",
-              "dose": "30 sec each side",
-              "tip": "Hand on a block; go only as far as the back stays long."
-            },
-            {
-              "name": "Easy seated twist (Bharadvajasana)",
-              "dose": "45 sec each side"
-            },
-            {
-              "name": "Seated side bend",
-              "dose": "30 sec each side"
-            },
-            {
-              "name": "Reclined twist (Supta Matsyendrasana)",
-              "dose": "1 min each side"
-            },
-            {
-              "name": "Shavasana (corpse pose)",
-              "dose": "3 min",
-              "tip": "Lie still and let the whole body go heavy before the meditation.",
-              "q": "shavasana how to relax"
-            }
-          ]
-        },
-        {
-          "step": "2. Meditation",
-          "title": "Body scan meditation, 15 minutes",
-          "mins": 15,
-          "id": "xu7-MvMRf0Q",
-          "tip": "Move attention slowly from the toes to the head, relaxing each part. Good on lifting days."
-        },
-        {
-          "step": "3. Workout",
+          "step": "Workout",
           "options": [
             {
               "label": "Gym",
@@ -1178,73 +791,7 @@
           ]
         }
       ]
-    },
-    {
-      "key": "Sun",
-      "name": "Sun",
-      "focus": "Rest day",
-      "note": "Just the yoga and meditation. An easy walk is fine. Works: gentle stretching for the hips, spine and back; breathing to relax.",
-      "tiles": [
-        {
-          "step": "1. Morning yoga",
-          "title": "Gentle & restorative",
-          "mins": 30,
-          "tip": "First thing in the morning, on an empty stomach (the morning tablet with water is fine). Breathe through the nose and never push into pain.",
-          "moves": [
-            {
-              "name": "Easy seated breathing",
-              "dose": "1 min",
-              "tip": "Sit tall, slow breaths through the nose. Notice how the body feels today."
-            },
-            {
-              "name": "Child's pose (Balasana)",
-              "dose": "2 min",
-              "tip": "Rest the forehead on a pillow."
-            },
-            {
-              "name": "Cat-cow (Marjaryasana-Bitilasana)",
-              "dose": "1 min"
-            },
-            {
-              "name": "Supported bridge",
-              "dose": "2 min",
-              "tip": "A block or firm cushion under the lower back."
-            },
-            {
-              "name": "Reclined bound angle (Supta Baddha Konasana)",
-              "dose": "3 min",
-              "tip": "Pillows under the knees."
-            },
-            {
-              "name": "Reclined twist (Supta Matsyendrasana)",
-              "dose": "1 min each side"
-            },
-            {
-              "name": "Legs up the wall (Viparita Karani)",
-              "dose": "5 min"
-            },
-            {
-              "name": "Alternate-nostril breathing (Anulom Vilom)",
-              "dose": "3 min",
-              "tip": "Slow and even; never force the breath.",
-              "q": "anulom vilom how to do"
-            },
-            {
-              "name": "Shavasana (corpse pose)",
-              "dose": "3 min",
-              "tip": "Lie still and let the whole body go heavy before the meditation.",
-              "q": "shavasana how to relax"
-            }
-          ]
-        },
-        {
-          "step": "2. Meditation",
-          "title": "Mindfulness meditation, 15 minutes",
-          "mins": 15,
-          "id": "JQE-XQkisp8",
-          "tip": "Notice thoughts and sounds without following them, and return to the breath."
-        }
-      ]
     }
-  ]
+  ],
+  "restMessage": "Sunday is a rest day. An easy walk is fine. Monday's push workout is below."
 }

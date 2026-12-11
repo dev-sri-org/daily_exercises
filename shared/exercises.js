@@ -47,6 +47,44 @@ function moveList(moves){
   }).join("")+'</ol>';
 }
 
+// A tile can offer a choice instead, e.g. a workout at the gym or at home:
+// "options": [{ label, title, mins, tip, moves }]. The phone remembers the last choice, so it opens on it next time.
+const member = location.pathname.split("/").slice(-2, -1)[0];
+const choiceKey = "choice-"+member;
+const store = {
+  get(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } },
+  set(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
+};
+const optId = o => (o.label && typeof o.label==="object") ? o.label.en : o.label;
+
+function tileText(x){
+  const t = FamilyApp.t, txt = TEXT[FamilyApp.lang()];
+  return '<h3 class="title">'+t(x.title)+'</h3>'+
+    (x.mins ? '<div class="meta">'+txt.mins(x.mins)+'</div>' : '')+(x.tip ? '<div class="tip">'+t(x.tip)+'</div>' : '')+
+    (x.moves ? moveList(x.moves) : '');
+}
+
+function optionsHtml(options){
+  const t = FamilyApp.t, saved = store.get(choiceKey);
+  const pick = Math.max(0, options.findIndex(o => optId(o)===saved));
+  return '<div class="choice" role="group" style="--n:'+options.length+'">'+options.map((o,i)=>
+      '<button type="button" data-choice="'+optId(o)+'" aria-pressed="'+(i===pick)+'">'+t(o.label)+'</button>').join("")+'</div>'+
+    options.map((o,i)=> '<div class="pane" data-choice="'+optId(o)+'"'+(i===pick ? '' : ' hidden')+'>'+tileText(o)+'</div>').join("");
+}
+
+// Tapping Gym or Home switches every card on the page and is remembered for the other days
+document.addEventListener("click", e=>{
+  const b = e.target.closest(".choice button");
+  if(!b) return;
+  const id = b.dataset.choice;
+  store.set(choiceKey, id);
+  document.querySelectorAll("#content .card").forEach(card=>{
+    if(!card.querySelector('.pane[data-choice="'+id+'"]')) return;
+    card.querySelectorAll(".choice button").forEach(x => x.setAttribute("aria-pressed", x.dataset.choice===id));
+    card.querySelectorAll(".pane").forEach(p => p.hidden = p.dataset.choice!==id);
+  });
+});
+
 function renderDay(d){
   const t = FamilyApp.t, txt = TEXT[FamilyApp.lang()];
   const hasVideo = d.tiles.some(tile => tile.id);
@@ -55,9 +93,7 @@ function renderDay(d){
   d.tiles.forEach(tile=>{
     html += '<article class="card">'+
       (tile.id ? '<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/'+tile.id+'?rel=0&playsinline=1&enablejsapi=1'+ytOrigin+'" title="'+t(tile.title)+'" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>' : '')+
-      '<div class="body"><div class="step">'+t(tile.step)+'</div><h3 class="title">'+t(tile.title)+'</h3>'+
-      (tile.mins ? '<div class="meta">'+txt.mins(tile.mins)+'</div>' : '')+(tile.tip ? '<div class="tip">'+t(tile.tip)+'</div>' : '')+
-      (tile.moves ? moveList(tile.moves) : '')+
+      '<div class="body"><div class="step">'+t(tile.step)+'</div>'+(tile.options ? optionsHtml(tile.options) : tileText(tile))+
       (tile.id ? '<div class="row"><a class="btn ghost" href="'+ytAppLink(tile.id)+'" data-yt="'+tile.id+'"'+(isAndroid?'':' target="_blank" rel="noopener"')+'>'+txt.watch+'</a></div>' : '')+
       '</div></article>';
   });

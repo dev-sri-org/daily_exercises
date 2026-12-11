@@ -80,6 +80,11 @@ body[data-section="shopping"]{--accent:#2f6f3e}
 .move{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px}
 .dose{color:var(--accent);font-weight:700;font-size:17px}
 .move-tip{color:var(--muted);font-size:16px}
+.choice{display:grid;grid-template-columns:repeat(var(--n,2),1fr);gap:8px;margin:2px 0 4px}
+.choice button{font:inherit;font-weight:700;font-size:18px;min-height:50px;border-radius:12px;border:2px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer}
+.choice button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.pane{display:flex;flex-direction:column;gap:8px}
+.pane[hidden]{display:none}
 .howto{color:var(--accent);font-size:16px;font-weight:600}
 .shop-for{color:var(--muted);font-size:16px;font-weight:600}
 .shop-group{font-size:15px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:8px 0 0;border-top:1px solid var(--line);padding-top:10px}

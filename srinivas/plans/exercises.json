@@ -1,5 +1,5 @@
 {
-  "subtitle": "Two dumbbell and bench workouts. Each has six compound lifts (push, pull, hinge and legs) and three for the arms and shoulders. Do A, then B at least 72 hours later, for example A on Monday and B on Thursday, so every muscle is trained twice a week.",
+  "subtitle": "Two dumbbell and bench workouts. Each has six compound lifts (push, pull, hinge and legs) three for the arms and shoulders, and three for the core. Do A, then B at least 72 hours later, for example A on Monday and B on Thursday, so every muscle is trained twice a week.",
   "safetyTitle": "Train safely",
   "safety": [
     "Check with the doctor before starting heavy lifting, especially if any medicine dose has changed recently.",
@@ -15,12 +15,12 @@
       "key": "A",
       "name": "A",
       "focus": "Whole body + arms & shoulders",
-      "note": "Dumbbell-only lifts first (squat, Romanian deadlift), then the bench (two pushes, two pulls), then shoulders, triceps and biceps. Do B next, at least 72 hours later.",
+      "note": "Dumbbell-only lifts first (squat, Romanian deadlift), then the bench (two pushes, two pulls), then shoulders, triceps and biceps, then core. Do B next, at least 72 hours later.",
       "tiles": [
         {
           "step": "Workout A",
           "title": "Whole body A: dumbbells & bench",
-          "mins": 60,
+          "mins": 70,
           "tip": "Rest 90 sec between sets on the six main lifts. Stop each set with 1 or 2 good reps left. Write down weights and reps so you can add a little each week.",
           "moves": [
             {
@@ -94,6 +94,28 @@
               "q": "incline dumbbell curl form"
             },
             {
+              "group": "Core",
+              "tip": "Slow and controlled; breathe out on the effort."
+            },
+            {
+              "name": "Dead bug",
+              "dose": "3 × 8 each side",
+              "tip": "Lower back stays pressed into the floor.",
+              "q": "dead bug exercise form"
+            },
+            {
+              "name": "Side plank",
+              "dose": "3 × 20–30 sec each side",
+              "tip": "From the knees if needed. Straight line from head to knees or feet.",
+              "q": "side plank beginner form"
+            },
+            {
+              "name": "Bird dog",
+              "dose": "3 × 8 each side",
+              "tip": "Reach the opposite arm and leg long; hips stay level. Pause 2 seconds.",
+              "q": "bird dog exercise form"
+            },
+            {
               "name": "Cool-down",
               "dose": "5 min",
               "tip": "Easy walk, then stretch the muscles you worked."
@@ -106,12 +128,12 @@
       "key": "B",
       "name": "B",
       "focus": "Whole body + arms & shoulders",
-      "note": "Dumbbell-only lifts first (overhead press, bent-over row), then the bench (split squat, hip thrust, a push and a pull), then biceps, rear shoulders and triceps. Do A next, at least 72 hours later.",
+      "note": "Dumbbell-only lifts first (overhead press, bent-over row), then the bench (split squat, hip thrust, a push and a pull), then biceps, rear shoulders and triceps, then core. Do A next, at least 72 hours later.",
       "tiles": [
         {
           "step": "Workout B",
           "title": "Whole body B: dumbbells & bench",
-          "mins": 60,
+          "mins": 70,
           "tip": "Rest 90 sec between sets on the six main lifts. Stop each set with 1 or 2 good reps left. Write down weights and reps so you can add a little each week.",
           "moves": [
             {
@@ -183,6 +205,28 @@
               "dose": "3 × 10–12",
               "tip": "Triceps. On the bench, lower the dumbbells beside the head, elbows pointing up.",
               "q": "dumbbell lying triceps extension form"
+            },
+            {
+              "group": "Core",
+              "tip": "Slow and controlled; breathe out on the effort."
+            },
+            {
+              "name": "Plank",
+              "dose": "3 × 30–40 sec",
+              "tip": "Straight line from head to heels, breathe normally. From the knees if needed.",
+              "q": "plank proper form"
+            },
+            {
+              "name": "Reverse crunch",
+              "dose": "3 × 10–12",
+              "tip": "Lying on the bench or floor, curl the hips up slowly. No swinging.",
+              "q": "reverse crunch form"
+            },
+            {
+              "name": "Suitcase carry",
+              "dose": "3 × 30 steps each side",
+              "tip": "One heavy dumbbell in one hand; stand tall, don't lean.",
+              "q": "suitcase carry form"
             },
             {
               "name": "Cool-down",

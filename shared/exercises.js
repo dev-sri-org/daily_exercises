@@ -37,14 +37,25 @@ const TEXT = {
 
 // A tile can have a video ("id"), a list of moves ("moves": [{name, dose, tip}]), or both.
 // Each move gets a "How to" link that searches YouTube for its "q" (or its name).
+// A move like { "group": "On the bench", "tip": "..." } is a heading that starts a new group; numbering carries on.
 function moveList(moves){
   const t = FamilyApp.t, txt = TEXT[FamilyApp.lang()];
-  return '<ol class="moves">'+moves.map(m=>{
+  let html = "", n = 0, open = false;
+  moves.forEach(m=>{
+    if(m.group){
+      if(open) html += '</ol>';
+      html += '<div class="move-group">'+t(m.group)+'</div>'+(m.tip ? '<div class="move-tip">'+t(m.tip)+'</div>' : '');
+      open = false;
+      return;
+    }
+    if(!open){ html += '<ol class="moves" start="'+(n+1)+'">'; open = true; }
+    n++;
     const q = "https://www.youtube.com/results?search_query="+encodeURIComponent(m.q || t(m.name)+" how to");
-    return '<li><div class="move"><strong>'+t(m.name)+'</strong>'+(m.dose ? '<span class="dose">'+t(m.dose)+'</span>' : '')+'</div>'+
+    html += '<li><div class="move"><strong>'+t(m.name)+'</strong>'+(m.dose ? '<span class="dose">'+t(m.dose)+'</span>' : '')+'</div>'+
       (m.tip ? '<div class="move-tip">'+t(m.tip)+'</div>' : '')+
       '<a class="howto" href="'+q+'" target="_blank" rel="noopener">'+txt.howto+'</a></li>';
-  }).join("")+'</ol>';
+  });
+  return html + (open ? '</ol>' : '');
 }
 
 // A tile can offer a choice instead, e.g. a workout at the gym or at home:

@@ -49,7 +49,7 @@ exercises/, meal_plan/    Old addresses; they redirect to the member's app
 
 ## Updating shared code
 
-Each `index.html` loads the shared files with `?v=6`. When you change `shared/*.js` or `app.css`, bump that number
+Each `index.html` loads the shared files with `?v=7`. When you change `shared/*.js` or `app.css`, bump that number
 in all four `index.html` files so phones fetch the new copies together instead of mixing old and new files.
 
 ## Plan format
@@ -68,6 +68,7 @@ Both plan files share these fields:
 Each exercise day has `tiles`: `{ step, title, mins, id, tip, moves }`. `id` is a YouTube video ID; `moves` is a list of exercises,
 `{ name, dose, tip, q }`, e.g. `{ "name": "Goblet squat", "dose": "3 × 10–12" }`. Each move gets a "How to" link that searches
 YouTube for `q`, or for its name. A tile can have a video, moves, or both.
+`{ "group": "On the bench", "tip": "..." }` in `moves` is a heading that starts a new group of moves; the numbering carries on.
 A tile can offer a choice instead, such as a workout at the gym or at home: `{ step, options: [{ label, title, mins, tip, moves }] }`.
 The card shows a button per `label` (e.g. Gym / Home); the phone remembers the last choice for the other days. No plan uses it at the moment.
 

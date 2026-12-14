@@ -15,7 +15,7 @@
       "key": "A",
       "name": "A",
       "focus": "Whole body + arms & shoulders",
-      "note": "Squat, Romanian deadlift, two pushes and two pulls, then shoulders, biceps and triceps. Do B next, at least 72 hours later.",
+      "note": "Dumbbell-only lifts first (squat, Romanian deadlift), then the bench (two pushes, two pulls), then shoulders, triceps and biceps. Do B next, at least 72 hours later.",
       "tiles": [
         {
           "step": "Workout A",
@@ -30,6 +30,9 @@
               "q": "full body warm up before weight training"
             },
             {
+              "group": "Dumbbells only"
+            },
+            {
               "name": "Goblet squat",
               "dose": "3 × 10–12",
               "tip": "Legs. Hold one dumbbell at the chest. Sit down between the heels, chest up.",
@@ -40,6 +43,9 @@
               "dose": "3 × 10",
               "tip": "Hinge. Push the hips back, dumbbells close to the legs, back flat.",
               "q": "dumbbell romanian deadlift form"
+            },
+            {
+              "group": "On the bench"
             },
             {
               "name": "Flat dumbbell bench press",
@@ -66,8 +72,7 @@
               "q": "dumbbell pullover form"
             },
             {
-              "name": "Arms & shoulders",
-              "dose": "3 exercises",
+              "group": "Isolation: arms & shoulders",
               "tip": "Lighter weights, 60 sec rest, no swinging."
             },
             {
@@ -77,16 +82,16 @@
               "q": "dumbbell lateral raise form"
             },
             {
-              "name": "Incline dumbbell curl",
-              "dose": "3 × 10–12",
-              "tip": "Biceps. Sit back on the incline bench, arms hanging; curl without moving the elbows.",
-              "q": "incline dumbbell curl form"
-            },
-            {
               "name": "Overhead dumbbell triceps extension",
               "dose": "3 × 10–12",
               "tip": "Triceps. Seated, one dumbbell in both hands, elbows close to the head.",
               "q": "seated overhead dumbbell triceps extension"
+            },
+            {
+              "name": "Incline dumbbell curl",
+              "dose": "3 × 10–12",
+              "tip": "Biceps. Sit back on the incline bench, arms hanging; curl without moving the elbows.",
+              "q": "incline dumbbell curl form"
             },
             {
               "name": "Cool-down",
@@ -101,7 +106,7 @@
       "key": "B",
       "name": "B",
       "focus": "Whole body + arms & shoulders",
-      "note": "Split squat, hip thrust, two pushes and two pulls, then rear shoulders, biceps and triceps. Do A next, at least 72 hours later.",
+      "note": "Dumbbell-only lifts first (overhead press, bent-over row), then the bench (split squat, hip thrust, a push and a pull), then biceps, rear shoulders and triceps. Do A next, at least 72 hours later.",
       "tiles": [
         {
           "step": "Workout B",
@@ -114,6 +119,24 @@
               "dose": "5 to 8 min",
               "tip": "Brisk marching, arm circles, 10 bodyweight squats, 10 hip hinges, then one light set of the first exercise.",
               "q": "full body warm up before weight training"
+            },
+            {
+              "group": "Dumbbells only"
+            },
+            {
+              "name": "Standing dumbbell overhead press",
+              "dose": "3 × 8–10",
+              "tip": "Push. Squeeze the glutes and brace; don't lean back.",
+              "q": "standing dumbbell overhead press form"
+            },
+            {
+              "name": "Bent-over dumbbell row",
+              "dose": "3 × 10",
+              "tip": "Pull. Hinge forward, back flat, pull both dumbbells to the hips.",
+              "q": "bent over dumbbell row form"
+            },
+            {
+              "group": "On the bench"
             },
             {
               "name": "Bulgarian split squat",
@@ -140,33 +163,20 @@
               "q": "chest supported dumbbell row incline bench"
             },
             {
-              "name": "Standing dumbbell overhead press",
-              "dose": "3 × 8–10",
-              "tip": "Push. Squeeze the glutes and brace; don't lean back.",
-              "q": "standing dumbbell overhead press form"
-            },
-            {
-              "name": "Bent-over dumbbell row",
-              "dose": "3 × 10",
-              "tip": "Pull. Hinge forward, back flat, pull both dumbbells to the hips.",
-              "q": "bent over dumbbell row form"
-            },
-            {
-              "name": "Arms & shoulders",
-              "dose": "3 exercises",
+              "group": "Isolation: arms & shoulders",
               "tip": "Lighter weights, 60 sec rest, no swinging."
-            },
-            {
-              "name": "Rear-delt fly",
-              "dose": "3 × 15",
-              "tip": "Shoulders (back). Chest on the incline bench, light weights, squeeze the shoulder blades.",
-              "q": "incline bench rear delt fly dumbbell"
             },
             {
               "name": "Hammer curl",
               "dose": "3 × 10–12",
               "tip": "Biceps and forearms. Palms facing each other, elbows still.",
               "q": "dumbbell hammer curl form"
+            },
+            {
+              "name": "Rear-delt fly",
+              "dose": "3 × 15",
+              "tip": "Shoulders (back). Chest on the incline bench, light weights, squeeze the shoulder blades.",
+              "q": "incline bench rear delt fly dumbbell"
             },
             {
               "name": "Lying dumbbell triceps extension",

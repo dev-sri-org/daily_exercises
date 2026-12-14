@@ -78,6 +78,7 @@ body[data-section="shopping"]{--accent:#2f6f3e}
 .moves{margin:0;padding-left:26px;font-size:19px}
 .moves li{padding:8px 0;border-top:1px solid var(--line)}
 .moves li:first-child{border-top:0;padding-top:0}
+.move-group{font-size:15px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:6px 0 0;border-top:1px solid var(--line);padding-top:10px}
 .move{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px}
 .dose{color:var(--accent);font-weight:700;font-size:17px}
 .move-tip{color:var(--muted);font-size:16px}

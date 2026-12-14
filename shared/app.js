@@ -112,7 +112,9 @@ function pick(id){
   section = sections.find(s => s.id===id) || sections[0];
   const days = (section.data && section.data.days) || [];
   todayIdx = days.findIndex(d => d.key===DAY_KEYS[now.getDay()]);
-  current = todayIdx>=0 ? todayIdx : 0;
+  // On a day with no plan, open on the next day that has one (e.g. Tuesday opens on Wednesday)
+  const next = [1,2,3,4,5,6].map(i => days.findIndex(d => d.key===DAY_KEYS[(now.getDay()+i)%7])).find(i => i>=0);
+  current = todayIdx>=0 ? todayIdx : (next ?? 0);
 }
 
 // Draw the whole page in the current language, keeping the chosen section and day

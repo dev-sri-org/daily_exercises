@@ -32,7 +32,7 @@ nanna/                    Nanna's app
   plans/exercises.json    Nanna's exercise plan
   plans/meals.json        Nanna's meal plan
 amma/                     Amma's app (same files, her own plans)
-srinivas/                 Srinivas's app: exercises only (gym or home), English only
+srinivas/                 Srinivas's app: exercises only (workouts A, B and C), English only
 saumya/                   Saumya's app (English only)
 tools/saumya_meals.py     Builds Saumya's meal plan (see below)
 exercises/, meal_plan/    Old addresses; they redirect to the member's app
@@ -49,7 +49,7 @@ exercises/, meal_plan/    Old addresses; they redirect to the member's app
 
 ## Updating shared code
 
-Each `index.html` loads the shared files with `?v=4`. When you change `shared/*.js` or `app.css`, bump that number
+Each `index.html` loads the shared files with `?v=5`. When you change `shared/*.js` or `app.css`, bump that number
 in all four `index.html` files so phones fetch the new copies together instead of mixing old and new files.
 
 ## Plan format
@@ -61,14 +61,14 @@ Both plan files share these fields:
 
 - `subtitle`: line under the title
 - `safetyTitle`, `safety`: the yellow notes box (a list of strings; `<strong>` is allowed)
-- `restMessage` (optional): shown on days with no plan, such as weekends
+- `restMessage` (optional): shown on days with no plan, such as weekends; the app then opens on the next day that has one
 - `days`: one entry per day, each with `key` (`Mon`…`Sun`), `name`, `focus` and an optional `note`
 
 Each exercise day has `tiles`: `{ step, title, mins, id, tip, moves }`. `id` is a YouTube video ID; `moves` is a list of exercises,
 `{ name, dose, tip, q }`, e.g. `{ "name": "Goblet squat", "dose": "3 × 10–12" }`. Each move gets a "How to" link that searches
 YouTube for `q`, or for its name. A tile can have a video, moves, or both.
 A tile can offer a choice instead, such as a workout at the gym or at home: `{ step, options: [{ label, title, mins, tip, moves }] }`.
-The card shows a button per `label` (e.g. Gym / Home); the phone remembers the last choice for the other days. Srinivas's workouts use this.
+The card shows a button per `label` (e.g. Gym / Home); the phone remembers the last choice for the other days. No plan uses it at the moment.
 
 Each meal plan day has `meals`: `{ slot, dish, items: [...], why, nutrition }`. `nutrition` is optional,
 `{ "kcal": 730, "protein": 45, "carbs": 37, "fat": 49, "fiber": 15 }` (grams); the app adds the day's meals up into a total shown above the cards. Times for each slot come from the plan's top-level `times`.

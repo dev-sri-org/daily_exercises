@@ -1,5 +1,5 @@
 {
-  "subtitle": "Three dumbbell and bench workouts a week. A and B are whole-body days with six compound lifts each (push, pull, hinge and legs), so every muscle is trained twice a week, at least 72 hours apart. C works the biceps, triceps and shoulders on their own.",
+  "subtitle": "Two dumbbell and bench workouts. Each has six compound lifts (push, pull, hinge and legs) and three for the arms and shoulders. Do A, then B at least 72 hours later, for example A on Monday and B on Thursday, so every muscle is trained twice a week.",
   "safetyTitle": "Train safely",
   "safety": [
     "Check with the doctor before starting heavy lifting, especially if any medicine dose has changed recently.",
@@ -12,16 +12,16 @@
   ],
   "days": [
     {
-      "key": "Mon",
-      "name": "Mon",
-      "focus": "Workout A: whole body",
-      "note": "Six compound lifts: squat, hinge, two pushes and two pulls. Works: thighs, glutes, hamstrings, chest, back, shoulders and arms.",
+      "key": "A",
+      "name": "A",
+      "focus": "Whole body + arms & shoulders",
+      "note": "Squat, Romanian deadlift, two pushes and two pulls, then shoulders, biceps and triceps. Do B next, at least 72 hours later.",
       "tiles": [
         {
           "step": "Workout A",
           "title": "Whole body A: dumbbells & bench",
-          "mins": 50,
-          "tip": "Rest 90 sec between sets. Stop each set with 1 or 2 good reps left. Write down weights and reps so you can add a little each week.",
+          "mins": 60,
+          "tip": "Rest 90 sec between sets on the six main lifts. Stop each set with 1 or 2 good reps left. Write down weights and reps so you can add a little each week.",
           "moves": [
             {
               "name": "Warm-up",
@@ -66,66 +66,21 @@
               "q": "dumbbell pullover form"
             },
             {
-              "name": "Cool-down",
-              "dose": "5 min",
-              "tip": "Easy walk, then stretch the muscles you worked."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "key": "Wed",
-      "name": "Wed",
-      "focus": "Workout C: arms & shoulders",
-      "note": "Isolation work, lighter weights and more reps. Works: front, side and rear shoulders, biceps and triceps.",
-      "tiles": [
-        {
-          "step": "Workout C",
-          "title": "Arms & shoulders: dumbbells & bench",
-          "mins": 40,
-          "tip": "Rest 60 sec between sets. Light weights you can control; no swinging.",
-          "moves": [
-            {
-              "name": "Warm-up",
-              "dose": "5 min",
-              "tip": "Arm circles, shoulder rolls, then one light set of the first exercise."
+              "name": "Arms & shoulders",
+              "dose": "3 exercises",
+              "tip": "Lighter weights, 60 sec rest, no swinging."
             },
             {
               "name": "Lateral raise",
               "dose": "3 × 12–15",
-              "tip": "Shoulders (side). Light weight, lift to shoulder height, no swinging.",
+              "tip": "Shoulders. Light weight, lift to shoulder height, no swinging.",
               "q": "dumbbell lateral raise form"
-            },
-            {
-              "name": "Rear-delt fly",
-              "dose": "3 × 15",
-              "tip": "Shoulders (back). Chest on the incline bench, light weights, squeeze the shoulder blades.",
-              "q": "incline bench rear delt fly dumbbell"
-            },
-            {
-              "name": "Front raise",
-              "dose": "2 × 12",
-              "tip": "Shoulders (front). Lift to eye level with the thumbs up; slow on the way down.",
-              "q": "dumbbell front raise form"
             },
             {
               "name": "Incline dumbbell curl",
               "dose": "3 × 10–12",
               "tip": "Biceps. Sit back on the incline bench, arms hanging; curl without moving the elbows.",
               "q": "incline dumbbell curl form"
-            },
-            {
-              "name": "Hammer curl",
-              "dose": "3 × 10–12",
-              "tip": "Biceps and forearms. Palms facing each other, elbows still.",
-              "q": "dumbbell hammer curl form"
-            },
-            {
-              "name": "Lying dumbbell triceps extension",
-              "dose": "3 × 10–12",
-              "tip": "Triceps. On the bench, lower the dumbbells beside the head, elbows pointing up.",
-              "q": "dumbbell lying triceps extension form"
             },
             {
               "name": "Overhead dumbbell triceps extension",
@@ -143,16 +98,16 @@
       ]
     },
     {
-      "key": "Fri",
-      "name": "Fri",
-      "focus": "Workout B: whole body",
-      "note": "The same muscles as A with different lifts, 72 hours after Monday's A and 72 hours before the next. Works: thighs, glutes, hamstrings, chest, back, shoulders and arms.",
+      "key": "B",
+      "name": "B",
+      "focus": "Whole body + arms & shoulders",
+      "note": "Split squat, hip thrust, two pushes and two pulls, then rear shoulders, biceps and triceps. Do A next, at least 72 hours later.",
       "tiles": [
         {
           "step": "Workout B",
           "title": "Whole body B: dumbbells & bench",
-          "mins": 50,
-          "tip": "Rest 90 sec between sets. Stop each set with 1 or 2 good reps left. Write down weights and reps so you can add a little each week.",
+          "mins": 60,
+          "tip": "Rest 90 sec between sets on the six main lifts. Stop each set with 1 or 2 good reps left. Write down weights and reps so you can add a little each week.",
           "moves": [
             {
               "name": "Warm-up",
@@ -197,6 +152,29 @@
               "q": "bent over dumbbell row form"
             },
             {
+              "name": "Arms & shoulders",
+              "dose": "3 exercises",
+              "tip": "Lighter weights, 60 sec rest, no swinging."
+            },
+            {
+              "name": "Rear-delt fly",
+              "dose": "3 × 15",
+              "tip": "Shoulders (back). Chest on the incline bench, light weights, squeeze the shoulder blades.",
+              "q": "incline bench rear delt fly dumbbell"
+            },
+            {
+              "name": "Hammer curl",
+              "dose": "3 × 10–12",
+              "tip": "Biceps and forearms. Palms facing each other, elbows still.",
+              "q": "dumbbell hammer curl form"
+            },
+            {
+              "name": "Lying dumbbell triceps extension",
+              "dose": "3 × 10–12",
+              "tip": "Triceps. On the bench, lower the dumbbells beside the head, elbows pointing up.",
+              "q": "dumbbell lying triceps extension form"
+            },
+            {
               "name": "Cool-down",
               "dose": "5 min",
               "tip": "Easy walk, then stretch the muscles you worked."
@@ -205,6 +183,5 @@
         }
       ]
     }
-  ],
-  "restMessage": "Rest day. Muscles grow while you rest; an easy walk is fine. Your next workout is below."
+  ]
 }

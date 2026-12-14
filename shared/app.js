@@ -52,7 +52,8 @@ if(askedLang==="te" || askedLang==="en") store.set("lang", askedLang);
 let lang = (askedLang || store.get("lang"))==="te" ? "te" : "en";
 const t = v => (v && typeof v==="object") ? (v[lang] || v.en || "") : (v || "");
 const ui = key => UI[lang][key];
-const dayName = (key, long) => DAY_NAMES[lang][key][long ? 1 : 0];
+// A plan can use its own day keys instead of weekdays (e.g. workouts "A" and "B"); those show as they are
+const dayName = (key, long) => DAY_NAMES[lang][key] ? DAY_NAMES[lang][key][long ? 1 : 0] : key;
 
 async function getJSON(url){
   const res = await fetch(url, { cache:"no-cache" });
@@ -107,6 +108,8 @@ async function start(){
   renderAll();
 }
 
+const lastDayKey = () => "day-"+member+"-"+section.id;
+
 // Choose a section and jump to today's day in it
 function pick(id){
   section = sections.find(s => s.id===id) || sections[0];
@@ -115,6 +118,11 @@ function pick(id){
   // On a day with no plan, open on the next day that has one (e.g. Tuesday opens on Wednesday)
   const next = [1,2,3,4,5,6].map(i => days.findIndex(d => d.key===DAY_KEYS[(now.getDay()+i)%7])).find(i => i>=0);
   current = todayIdx>=0 ? todayIdx : (next ?? 0);
+  // Not a weekly plan (no day is a weekday): open on the one chosen last time
+  if(!days.some(d => DAY_KEYS.includes(d.key))){
+    const last = days.findIndex(d => d.key===store.get(lastDayKey()));
+    current = last>=0 ? last : 0;
+  }
 }
 
 // Draw the whole page in the current language, keeping the chosen section and day
@@ -172,7 +180,7 @@ function renderTabs(){
     if(i===todayIdx){ b.classList.add("today"); b.dataset.today = ui("today"); }
     b.setAttribute("role","tab");
     b.setAttribute("aria-selected", i===current);
-    b.onclick = ()=>{ current=i; renderTabs(); renderDay(); };
+    b.onclick = ()=>{ current=i; store.set(lastDayKey(), days[i].key); renderTabs(); renderDay(); };
     el.appendChild(b);
   });
   labelTabs();
@@ -188,7 +196,7 @@ function labelTabs(){
 function renderDay(){
   const plan = section.data;
   let html = "";
-  if(todayIdx===-1 && plan.restMessage) html += '<div class="rest">'+t(plan.restMessage)+'</div>';
+  if(todayIdx===-1 && plan.restMessage && plan.days.some(d => DAY_KEYS.includes(d.key))) html += '<div class="rest">'+t(plan.restMessage)+'</div>';
   $("content").innerHTML = html + section.renderDay(plan.days[current]);
   addDots();
   if(section.afterRender) section.afterRender();

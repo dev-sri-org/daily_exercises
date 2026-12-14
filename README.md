@@ -32,7 +32,7 @@ nanna/                    Nanna's app
   plans/exercises.json    Nanna's exercise plan
   plans/meals.json        Nanna's meal plan
 amma/                     Amma's app (same files, her own plans)
-srinivas/                 Srinivas's app: exercises only (workouts A, B and C), English only
+srinivas/                 Srinivas's app: exercises only (workouts A and B), English only
 saumya/                   Saumya's app (English only)
 tools/saumya_meals.py     Builds Saumya's meal plan (see below)
 exercises/, meal_plan/    Old addresses; they redirect to the member's app
@@ -49,7 +49,7 @@ exercises/, meal_plan/    Old addresses; they redirect to the member's app
 
 ## Updating shared code
 
-Each `index.html` loads the shared files with `?v=5`. When you change `shared/*.js` or `app.css`, bump that number
+Each `index.html` loads the shared files with `?v=6`. When you change `shared/*.js` or `app.css`, bump that number
 in all four `index.html` files so phones fetch the new copies together instead of mixing old and new files.
 
 ## Plan format
@@ -62,7 +62,8 @@ Both plan files share these fields:
 - `subtitle`: line under the title
 - `safetyTitle`, `safety`: the yellow notes box (a list of strings; `<strong>` is allowed)
 - `restMessage` (optional): shown on days with no plan, such as weekends; the app then opens on the next day that has one
-- `days`: one entry per day, each with `key` (`Mon`…`Sun`), `name`, `focus` and an optional `note`
+- `days`: one entry per day, each with `key` (`Mon`…`Sun`), `name`, `focus` and an optional `note`.
+  A plan can use other keys instead, like Srinivas's workouts `A` and `B`: the tabs then show the keys, and the app opens on the one picked last
 
 Each exercise day has `tiles`: `{ step, title, mins, id, tip, moves }`. `id` is a YouTube video ID; `moves` is a list of exercises,
 `{ name, dose, tip, q }`, e.g. `{ "name": "Goblet squat", "dose": "3 × 10–12" }`. Each move gets a "How to" link that searches
